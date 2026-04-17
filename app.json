@@ -1,0 +1,14 @@
+{
+  "expo": {
+    "name": "Lab 14",
+    "slug": "lab-14",
+    "version": "1.0.0",
+    "sdkVersion": "49.0.0",
+    "platforms": ["ios", "android", "web"],
+    "orientation": "portrait",
+    "backgroundColor": "#ffffff",
+    "updates": { "fallbackToCacheTimeout": 0 },
+    "assetBundlePatterns": ["**/*"],
+    "ios": { "supportsTablet": true }
+  }
+}
